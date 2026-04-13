@@ -1,16 +1,24 @@
-## Hi there 👋
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:c9a227&height=180&section=header&text=&fontSize=0"/>
 
-<!--
-**d-wojdyla/d-wojdyla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=24&duration=2500&pause=1500&color=C9A227&center=true&vCenter=true&repeat=false&width=330&height=45&lines=i+build+things." alt="Typing SVG" />
+  </a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <samp>cool stuff on the internet</samp>
+
+  `code` · `design` · `ship`
+
+</div>
+
+<br/>
+
+<div align="center">
+  <samp>
+    <a href="https://wojdyla.tech">wojdyla.tech</a> · 
+    <a href="mailto:wojdyla.tech@gmail.com">wojdyla.tech@gmail.com</a>
+  </samp>
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:c9a227,50:161b22,100:0d1117&height=100&section=footer"/>
